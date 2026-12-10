@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PLS-VLA research project: skill-level representations for vision-language-action models, dataset processing, and robotic manipulation evaluation.">
+<title>PLS-VLA | Project Page</title>
+<style>
+:root{--ink:#363636;--muted:#707070;--blue:#3273dc;--light:#f5f5f5;--width:960px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:white;color:var(--ink);font:16px/1.6 "Noto Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.container{max-width:var(--width);margin:0 auto;padding:0 24px}.hero{text-align:center;padding:58px 0 47px}.hero .container{max-width:1060px}h1,h2,h3{font-family:"Google Sans","Noto Sans",Arial,sans-serif;color:#292929;line-height:1.2}h1{font-size:clamp(31px,4.1vw,46px);font-weight:700;letter-spacing:-.035em;margin:0 auto 22px;max-width:990px}.affiliation{font-size:20px;margin:0 0 5px}.status{font-size:17px;margin:5px 0 20px;color:#555}.links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.links a{display:inline-flex;align-items:center;gap:7px;padding:7px 15px;background:#363636;color:white;border-radius:999px;font-size:15px;line-height:1.45}.links a:hover{background:#222;text-decoration:none}.links svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8}section{padding:43px 0 48px}.shade{background:var(--light)}h2{text-align:center;font-size:30px;letter-spacing:-.025em;font-weight:650;margin:0 0 23px}h3{font-size:21px;font-weight:600;text-align:center;margin:0 0 18px}p{margin:0 0 14px}.abstract{max-width:790px;text-align:justify;margin:0 auto;line-height:1.65}.intro{max-width:800px;text-align:center;margin:0 auto 24px}.figure{margin:0 auto;text-align:center}.arch{max-width:860px}.figure img{display:block;max-width:100%;height:auto;margin:0 auto}.placeholder{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;background:#eeeeee;color:#777;font-size:14px;position:relative;overflow:hidden;text-align:center;padding:15px}.placeholder svg{width:29px;height:29px;stroke:#999;fill:none;stroke-width:1.5}.arch .placeholder{aspect-ratio:2.65/1;background:#f4f4f4;border:1px dashed #d2d2d2}.caption{font-size:15px;line-height:1.5;margin:11px auto 0;max-width:850px;text-align:center;color:#4a4a4a}.single{max-width:760px;margin:0 auto}.media{margin:0;min-width:0}.video-shell{position:relative;aspect-ratio:16/9;overflow:hidden;background:#eee;border-radius:3px}.video-shell .placeholder{height:100%;width:100%}.video-shell video{position:absolute;inset:0;width:100%;height:100%;background:#111;object-fit:contain}.video-shell:not(.loaded) video{visibility:hidden}.video-shell.loaded .placeholder{visibility:hidden}.media figcaption{font-size:15px;font-weight:500;text-align:center;margin:9px 0 0;line-height:1.4}.task-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 16px;margin:0 auto}.task-grid .media{flex:0 0 calc((100% - 32px)/3)}.real{max-width:730px}.table-wrap{max-width:850px;margin:0 auto;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;text-align:center;min-width:520px;font-variant-numeric:tabular-nums}thead{border-top:2px solid #333;border-bottom:1px solid #333}tbody{border-bottom:2px solid #333}th,td{padding:10px 12px}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th{font-weight:650}tr.mean{border-top:1px solid #aaa;font-weight:650}tr.real-row{border-top:1px solid #aaa}.note{font-size:13px;color:#666;text-align:left;margin:10px 0 0}footer{background:#fafafa;padding:30px 0 35px;color:#666;font-size:14px;text-align:center}footer p{margin:0 auto;max-width:760px}[hidden]{display:none!important}a:focus-visible,video:focus-visible{outline:2px solid var(--blue);outline-offset:4px}@media(max-width:700px){.container{padding:0 19px}.hero{padding:38px 0 30px}.affiliation{font-size:17px}.status{font-size:15px}section{padding:32px 0 36px}h2{font-size:26px}.abstract{text-align:left}.task-grid .media{flex-basis:calc((100% - 16px)/2)}.arch .placeholder{min-height:160px;width:100%}}@media(max-width:420px){.task-grid .media{flex-basis:100%}.links a{font-size:13px;padding:6px 10px}}
+.video-shell iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.external-video-link{display:block;text-align:center;font-size:13px;margin-top:5px}</style>
+</head>
+<body>
+<header class="hero"><div class="container">
+<!-- Descriptive working title; replace with the official project title once confirmed. -->
+<h1>PLS-VLA: Exploring Skill-Level Representations for Vision-Language-Action Models</h1>
+<!-- Add the approved author list here before publication. -->
+<p class="affiliation">Existential Robotics Lab, University of California San Diego</p>
+<p class="status">Ongoing Research &nbsp;·&nbsp; Preliminary Results</p>
+<div class="links"><a href="#method"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M6.5 10v7.5H14"/></svg>Method</a><a href="#simulation"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></svg>Videos</a><a href="#results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-5m5 5V6m5 10V9"/></svg>Results</a></div>
+</div></header>
+<main>
+<section class="shade" id="abstract"><div class="container"><h2>Abstract</h2><p class="abstract">PLS-VLA investigates skill-level representations for vision-language-action models in robotic manipulation. The project explores how task-relevant information from demonstrations can be organized into skill-level representations. Our current work includes BEHAVIOR-1K dataset processing and skill segmentation, multi-task policy evaluation on LIBERO-90, and real-world pick-and-place evaluation on Reachy-2.</p></div></section>
+<section id="method"><div class="container"><h2>Method Overview</h2><figure class="figure arch"><div id="arch-placeholder" class="placeholder"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="3" width="11" height="8" rx="1"/><rect x="19" y="3" width="11" height="8" rx="1"/><path d="M7.5 11v6h17v-6M16 17v5"/><rect x="10" y="22" width="12" height="7" rx="1"/></svg>Architecture figure</div><img id="architecture-image" alt="PLS-VLA architecture" hidden><figcaption class="caption"><strong>PLS-VLA architecture.</strong> Overview of the proposed framework.</figcaption></figure></div></section>
+<section class="shade" id="dataset"><div class="container"><h2>Dataset Processing &amp; Skill Segmentation</h2><p class="intro">BEHAVIOR-1K demonstrations are processed into skill-level segments for subsequent representation learning.</p><div class="single" id="dataset-video"></div></div></section>
+<section id="simulation"><div class="container"><h2>Simulation Evaluation</h2><h3>LIBERO-90 Multi-task Manipulation</h3><p class="intro">Policy rollouts on five tasks from LIBERO-90.</p><div class="task-grid" id="sim-videos"></div></div></section>
+<section class="shade" id="real-robot"><div class="container"><h2>Real-world Evaluation</h2><h3>Reachy-2</h3><div class="single real" id="real-video"></div></div></section>
+<section id="results"><div class="container"><h2>Results</h2><h3>Preliminary Multi-task Performance</h3><div class="table-wrap"><table aria-label="Preliminary success rates"><thead><tr><th scope="col">Environment</th><th scope="col">Task</th><th scope="col">Trials</th><th scope="col">Successes</th><th scope="col">Success Rate (%)</th></tr></thead><tbody id="result-rows"></tbody></table><p class="note">— denotes a result not yet provided. LIBERO-90 average is the mean of the five evaluated task success rates, not the full benchmark score.</p></div></div></section>
+</main>
+<footer><div class="container"><p>Project page design inspired by <a href="https://deng-cy20.github.io/SMoDP/">SMoDP</a> and the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Academic Project Page Template</a>.</p></div></footer>
+<script>
+// Edit the task names and verified trial/success counts here. Leave missing values as null.
+const simulation = [
+ {title:'Task 1',file:'libero_task_01.mp4',trials:null,successes:null},
+ {title:'Task 2',file:'libero_task_02.mp4',trials:null,successes:null},
+ {title:'Task 3',file:'libero_task_03.mp4',trials:null,successes:null},
+ {title:'Task 4',file:'libero_task_04.mp4',trials:null,successes:null},
+ {title:'Task 5',file:'libero_task_05.mp4',trials:null,successes:null}
+];
+const dataset = {title:'BEHAVIOR-1K skill segmentation',file:'behavior1k_segmentation.mp4'};
+const real = {title:'Pick and Place',file:'reachy_pick_place.mp4',driveId:'18IdvuY7hZZuxzXJHZNwc-nsYsV1b-ZZG',trials:null,successes:null};
+function makeVideo(item){
+ const fig=document.createElement('figure');fig.className='media';
+ const shell=document.createElement('div');shell.className='video-shell';
+ if(item.driveId){
+  const frame=document.createElement('iframe');frame.src='https://drive.google.com/file/d/'+item.driveId+'/preview';frame.title=item.title;frame.allow='autoplay; fullscreen';frame.allowFullscreen=true;frame.loading='lazy';
+  const caption=document.createElement('figcaption');caption.textContent=item.title;
+  const link=document.createElement('a');link.className='external-video-link';link.href='https://drive.google.com/file/d/'+item.driveId+'/view';link.target='_blank';link.rel='noopener noreferrer';link.textContent='Open video in Google Drive';
+  shell.append(frame);fig.append(shell,caption,link);return fig;
+ }
+ const ph=document.createElement('div');ph.className='placeholder';ph.innerHTML='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="13"/><path d="m13 10 9 6-9 6z" stroke-linejoin="round"/></svg><span>Video to be added</span>';
+ const v=document.createElement('video');v.controls=true;v.playsInline=true;v.preload='metadata';v.setAttribute('aria-label',item.title);
+ v.addEventListener('loadedmetadata',()=>shell.classList.add('loaded'));v.addEventListener('error',()=>shell.classList.remove('loaded'));v.src='assets/videos/'+item.file;
+ const caption=document.createElement('figcaption');caption.textContent=item.title;
+ shell.append(ph,v);fig.append(shell,caption);return fig;
+}
+document.querySelector('#dataset-video').append(makeVideo(dataset));
+simulation.forEach(item=>document.querySelector('#sim-videos').append(makeVideo(item)));
+document.querySelector('#real-video').append(makeVideo(real));
+const img=document.querySelector('#architecture-image');img.addEventListener('load',()=>{img.hidden=false;document.querySelector('#arch-placeholder').hidden=true});img.src='assets/images/architecture.png';
+function rate(item){return Number.isInteger(item.trials)&&item.trials>0&&Number.isInteger(item.successes)&&item.successes>=0&&item.successes<=item.trials?100*item.successes/item.trials:null}
+function row(values,klass=''){const tr=document.createElement('tr');tr.className=klass;for(const x of values){const td=document.createElement('td');td.textContent=x??'—';tr.append(td)}document.querySelector('#result-rows').append(tr)}
+const fmt=v=>v===null?'—':v.toFixed(1);
+simulation.forEach(item=>row(['LIBERO-90',item.title,item.trials,item.successes,fmt(rate(item))]));
+const rates=simulation.map(rate);const complete=rates.every(v=>v!==null);row(['LIBERO-90','Average',null,null,fmt(complete?rates.reduce((a,b)=>a+b,0)/rates.length:null)],'mean');
+row(['Reachy-2',real.title,real.trials,real.successes,fmt(rate(real))],'real-row');
+</script>
+</body>
+</html>
