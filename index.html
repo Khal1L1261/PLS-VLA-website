@@ -33,6 +33,7 @@ a:hover { color: #1d4ed8; text-decoration: underline; }
 .hero .container { max-width: 1200px; }
 h1, h2, h3 { line-height: 1.2; }
 h1 { margin: 0 0 2rem; font-size: 3rem; font-weight: 800; line-height: 1.1; }
+.authors { margin: 0 0 0.5rem; font-size: 1.25rem; font-weight: 500; }
 .affiliation { margin: 0 0 0.25rem; font-size: 1.25rem; font-weight: 500; }
 .status { margin: 0 0 1.5rem; color: var(--muted); }
 .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; }
@@ -125,7 +126,7 @@ a:focus-visible, video:focus-visible { outline: 2px solid var(--blue); outline-o
   .container { padding-inline: 1rem; }
   .hero { padding: 3rem 0 2rem; }
   h1 { margin-bottom: 1.5rem; font-size: 2.5rem; line-height: 1.2; }
-  .affiliation, .abstract { font-size: 1rem; }
+  .authors, .affiliation, .abstract { font-size: 1rem; }
   .abstract { text-align: left; }
   .task-grid .media { flex-basis: calc((100% - 1rem) / 2); }
 }
@@ -140,7 +141,7 @@ a:focus-visible, video:focus-visible { outline: 2px solid var(--blue); outline-o
 <header class="hero"><div class="container">
 <!-- Descriptive working title; replace with the official project title once confirmed. -->
 <h1>PLS-VLA: Exploring Skill-Level Representations for Vision-Language-Action Models</h1>
-<!-- Add the approved author list here before publication. -->
+<p class="authors">Pengxuan Zhang, Nikola Raicevic, Umar Syed, Nikolay Atanasov<sup>*</sup></p>
 <p class="affiliation">Existential Robotics Lab, University of California San Diego</p>
 <p class="status">Ongoing Research &nbsp;·&nbsp; Preliminary Results</p>
 <div class="links"><a href="#method"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M6.5 10v7.5H14"/></svg>Method</a><a href="#simulation"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></svg>Videos</a><a href="#results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M8 16v-5m5 5V6m5 10V9"/></svg>Results</a></div>
@@ -234,7 +235,7 @@ const simulation = [
  {title:'Task 4: Put soup in basket',file:'04-soup-in-basket.mp4'},
  {title:'Task 5: Put book in caddy',file:'05-book-in-caddy.mp4'}
 ];
-const dataset = {title:'BEHAVIOR-1K skill segmentation',file:'behavior1k_segmentation.mp4'};
+const dataset = {title:'BEHAVIOR-1K skill segmentation',file:'skill_segmentation.mp4'};
 const real = {
  title:'Reachy-2 pick-and-place rollout',
  file:'reachy_rollout.mp4',
